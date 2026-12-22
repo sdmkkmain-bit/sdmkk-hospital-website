@@ -1,20 +1,21 @@
 export default function JourneyTimeline() {
  const journeyTimeline = [
-  {
-    year: "1984",
-    title: "The Beginning",
-    description: (
-      <>
-        Shree Dombivali Manav Kalyan Kendra Charitable Hospital was established on the auspicious occasion
-         of Gudi Padwa through the vision and dedicated efforts of{" "}
-        <strong>
-          Dr. Mulchand Chheda, Shri Mavji Vora, Shri Premji Savla
-        </strong>{" "}
-        and their committed team. The institution began its journey with a humble 500 sq. ft. charitable 
-        healthcare facility devoted to serving society.
-      </>
-    ),
-  },
+{
+  year: "2 April 1984",
+  title: "The Beginning",
+  description: (
+    <>
+      Shree Dombivali Manav Kalyan Kendra Charitable Hospital was established
+     on the <strong>2nd of April, 1984</strong>, on the auspicious occasion of{" "}
+      <strong>Gudi Padwa</strong>, through the vision and dedicated efforts of{" "}
+      <strong>
+        Dr. Mulchand Chheda, Shri Mavji Vora, Shri Premji Savla
+      </strong>{" "}
+      and their committed team. The institution began its journey with a humble
+      500 sq. ft. charitable healthcare facility devoted to serving society.
+    </>
+  ),
+},
     {
       year: "1984 – 2023",
       title: "Steady Growth",
